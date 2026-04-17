@@ -1,0 +1,82 @@
+[
+  {
+    "id": "e1",
+    "name": "QuantumX Noise-Cancelling Headphones",
+    "category": "electronics",
+    "description": "Premium over-ear headphones with active noise cancellation and 40-hour battery life. Perfect for travel and deep focus work.",
+    "price": 299.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80"
+  },
+  {
+    "id": "e2",
+    "name": "Lumina Smart Fitness Watch",
+    "category": "electronics",
+    "description": "Track your health metrics, heart rate, and sleep patterns. Features a vibrant OLED display and waterproof design.",
+    "price": 199.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80"
+  },
+  {
+    "id": "e3",
+    "name": "Aero Drone 4K Pro",
+    "category": "electronics",
+    "description": "Capture stunning aerial photography with a 3-axis gimbal and 4K camera. Includes obstacle avoidance sensors.",
+    "price": 799.00,
+    "image": "https://images.unsplash.com/photo-1507582020474-9a35b7d455d9?w=800&q=80"
+  },
+  {
+    "id": "e4",
+    "name": "Nova Portable Power Station",
+    "category": "electronics",
+    "description": "High-capacity 500Wh portable battery for camping or emergencies. Includes AC outlets and fast-charging USB ports.",
+    "price": 349.50,
+    "image": "https://images.unsplash.com/photo-1620050800366-07797b5e6727?w=800&q=80"
+  },
+  {
+    "id": "e5",
+    "name": "Echo Desktop Speaker System",
+    "category": "electronics",
+    "description": "Immersive 2.1 channel desktop speakers with rich bass. Enhances your gaming and media experience.",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=800&q=80"
+  },
+  {
+    "id": "c1",
+    "name": "Alpine Expedition Jacket",
+    "category": "clothing",
+    "description": "Waterproof and windproof insulated jacket designed for extreme winter conditions. Features multiple utility pockets.",
+    "price": 249.00,
+    "image": "https://images.unsplash.com/photo-1551028719-01c1eb562145?w=800&q=80"
+  },
+  {
+    "id": "c2",
+    "name": "Urban Flex Denim Jeans",
+    "category": "clothing",
+    "description": "Comfortable, stretch-fit denim that moves with you. Classic styling with a modern, tailored cut.",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=80"
+  },
+  {
+    "id": "c3",
+    "name": "Merino Wool Base Layer Set",
+    "category": "clothing",
+    "description": "Breathable, odor-resistant merino wool top and bottom. Essential for hiking and outdoor sports.",
+    "price": 110.00,
+    "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=800&q=80"
+  },
+  {
+    "id": "c4",
+    "name": "CloudStrider Running Shoes",
+    "category": "clothing",
+    "description": "Lightweight athletic shoes with maximum energy return and cushioning. Ideal for marathon training.",
+    "price": 135.50,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80"
+  },
+  {
+    "id": "c5",
+    "name": "Zenith Yoga Leggings",
+    "category": "clothing",
+    "description": "High-waisted, moisture-wicking fabric offering squat-proof coverage and ultimate comfort during workouts.",
+    "price": 65.00,
+    "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800&q=80"
+  }
+]
